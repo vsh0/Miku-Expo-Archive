@@ -1,0 +1,206 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: Jura, sans-serif;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+.navbar-brand {
+  font-family: "Jura", sans-serif;
+}
+p {
+  color: #ffffff;
+}
+
+a {
+  text-decoration: none;
+}
+
+body,
+td {
+  background-color: rgb(0, 0, 0) !important;
+  color: rgb(255, 255, 255) !important;
+}
+
+th {
+  background-color: rgb(0, 0, 0) !important;
+  color: #3afffc !important;
+}
+
+.text-mute {
+  color: rgb(220, 28, 121) !important;
+}
+
+.form-select {
+  background-color: rgb(0, 0, 0) !important;
+  color: rgb(255, 255, 255) !important;
+}
+
+.accordian-item {
+  background-color: rgb(0, 0, 0) !important;
+  color: rgb(255, 255, 255) !important;
+}
+
+::-moz-selection {
+  /* Code for Firefox */
+  color: rgb(255, 255, 255);
+  background: rgb(220, 28, 121) 80%;
+}
+
+::selection {
+  color: rgb(255, 255, 255);
+  background: rgb(220, 28, 121) 80%;
+}
+
+.masthead {
+  background-size: cover;
+  background-position: center top;
+  min-height: 90vh;
+  padding-top: 76px;
+  box-sizing: border-box;
+  position: relative;
+}
+
+.color-overlay {
+  position: absolute;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.2);
+}
+
+@media (max-width: 768px) {
+  .masthead {
+    min-height: 60vh;
+    padding-top: 64px;
+  }
+}
+
+.custom-navbar,
+.custom-navbar .offcanvas,
+footer {
+  background-color: rgb(0, 0, 0) !important;
+}
+
+.border-bottom {
+  border-color: #3afffc !important;
+  border-width: 1px !important;
+}
+
+.custom-navbar .navbar-brand,
+.custom-navbar .offcanvas-title {
+  color: #3afffc !important;
+}
+
+i {
+  fill: #3afffc !important;
+}
+
+/* 3. Navigation Links */
+.custom-navbar .nav-link,
+.nav-link i {
+  color: #3afffc;
+}
+
+/* 4. Hover & Active Link States */
+.custom-navbar .nav-link:hover,
+.custom-navbar .nav-link.active,
+.nav-link:hover i {
+  color: #1b6b69 !important;
+}
+
+.nav-link {
+  color: #3afffc !important;
+  text-decoration: none;
+}
+
+.logo {
+  width: 12rem;
+  height: auto;
+}
+.display-1 {
+  color: rgb(220, 28, 121);
+}
+
+#backdrop {
+  display: none;
+  position: fixed;
+  background: rgba(0, 0, 0, 0.5);
+  top: 0;
+  left: 0;
+  height: 100vh;
+  width: 100vw;
+  z-index: 1;
+}
+
+#login_modal {
+  display: none;
+  position: fixed;
+  background: black;
+  padding: 10px;
+  width: 40rem;
+  min-height: 40vh;
+  top: 100px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 99;
+  text-align: center;
+  font-size: 20px;
+  border: #3afffc 1px solid;
+  border-radius: 1rem;
+}
+
+form#login,
+form#miku_userForm {
+  display: flex;
+  width: 30rem;
+  flex-direction: column;
+  text-align: left;
+  margin: auto;
+  gap: 5px;
+}
+
+.close.cursor {
+  position: absolute;
+  right: 15px;
+  cursor: pointer;
+  font-size: 50px;
+  font-weight: bold;
+  line-height: 1;
+}
+
+.login-container {
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+#login_modal .btn {
+  margin-top: 10px;
+  width: 100%;
+}
+
+.modal_logo {
+  width: 10rem;
+  height: auto;
+  padding: 1rem;
+}
+
+.button1 {
+  border-color: rgb(220, 28, 121) !important;
+  background-color: rgb(220, 28, 121);
+}
+
+.pagehead {
+  margin-top: 3rem;
+  background-size: cover;
+  background-position: center bottom;
+  min-height: 20vh;
+  position: relative;
+  text-shadow: 0px 0px 10px rgba(0, 0, 0, 0.7);
+}
