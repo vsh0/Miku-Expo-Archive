@@ -13,11 +13,13 @@ function loginUser() {
     })
     .then((data) => {
       if (data.success) {
+        // Show the message, display the username on the page, close the modal
         document.getElementById("login_response").innerHTML = data.message;
         document.getElementById("user_name").innerHTML =
           formData.get("username");
         closeModal();
       } else {
+        // Login failed: show the error and keep the modal open
         document.getElementById("login_response").innerHTML = data.message;
       }
     })
@@ -25,9 +27,9 @@ function loginUser() {
       console.error("Error:", error);
     });
 
-  return false;
+  return false; // stops the form reloading the page
 }
-
+// Sends the create user form to create_user.php and shows the result
 function createUser() {
   const formData = new FormData(document.getElementById("miku_userForm"));
 
@@ -37,11 +39,12 @@ function createUser() {
   })
     .then((response) => {
       if (response.ok) {
-        return response.text(); // or response.json() based on your response type
+        return response.text();
       }
       throw new Error("Network response was not ok.");
     })
     .then((data) => {
+      // show the message
       document.getElementById("login_response2").innerHTML = data;
     })
     .catch((error) => {
@@ -53,6 +56,7 @@ function createUser() {
 
 /*Show the login*/
 let showLoginModal = () => {
+  // Make the modal and the dark backdrop visible
   let modal = document.getElementById("login_modal");
   modal.style.display = "block";
   document.getElementById("backdrop").style.display = "block";
@@ -72,7 +76,7 @@ let showLoginModal = () => {
                 <div class="div-border" id="buttons">
                     <input class="button1 btn btn-outline-light btn-lg rounded-pill" type="submit" value="Login">
                 </div>
-                <button class="btn btn-outline-light rounded-pill" onclick="showCreateUserModal()">Create User</button>
+                <button type=button class="btn btn-outline-light rounded-pill" onclick="showCreateUserModal()">Create User</button>
             </form>
 
             <div class="div-border" id="login_response"><br></div>
@@ -80,7 +84,7 @@ let showLoginModal = () => {
             
             </div>
 `;
-
+  // Put the header and content into the modal
   modal.innerHTML = modal_header + modal_content;
 };
 
@@ -129,11 +133,14 @@ let closeModal = () => {
   document.getElementById("backdrop").style.display = "none";
 };
 
+// Show the basket modal
+
 let showShoppingBasket = () => {
   let modal = document.getElementById("basket_modal");
   modal.style.display = "block";
 };
 
+// Hide the basket modal
 let closeBasketModal = () => {
   document.getElementById("basket_modal").style.display = "none";
 };
